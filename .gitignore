@@ -136,3 +136,16 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# IDE-generated files
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+.vsconfig
+
+# Unity template welcome assets
+/Assets/Welcome/
+/Assets/Welcome.meta
